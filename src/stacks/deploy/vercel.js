@@ -1,0 +1,15 @@
+module.exports = {
+  steps: [
+    {
+      name: "Deploy to Vercel",
+      uses: "amondnet/vercel-action@v25",
+      with: {
+        "vercel-token": "${{ secrets.VERCEL_TOKEN }}",
+        "vercel-org-id": "${{ secrets.VERCEL_ORG_ID }}",
+        "vercel-project-id": "${{ secrets.VERCEL_PROJECT_ID }}",
+        "vercel-args": "--prod",
+      },
+    },
+  ],
+  env: {},
+};
